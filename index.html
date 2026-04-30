@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MY PORTFOLIO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo" onclick="showSection('home', this)">JOM</div>
+    <nav>
+      <a href="#" onclick="showSection('about', this); return false;">About Me</a>
+      <a href="#" onclick="showSection('projects', this); return false;">Projects</a>
+      <a href="#" onclick="showSection('contact', this); return false;">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section class="section active" id="home">
+    <div class="hero">
+      <div class="left">
+        <p class="intro">Hello, I'm</p>
+        <h1>JOM<br>VILLAFLORES</h1>
+      </div>
+      <div class="center">
+        <div class="glow"></div>
+        <img src="assets/images/j.jfif" alt="Profile">
+      </div>
+      <div class="right">
+        <p class="creative">Creative</p>
+        <h2>Developer<br>& Designer</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="section" id="about">
+    <div class="about-content">
+      <div class="about-img">
+        <img src="assets/images/j.jfif" alt="Jom Villaflores">
+      </div>
+      <div class="about-text">
+        <h2>About <span>Me</span></h2>
+        <p>
+          Hi! I'm <strong>Jom Villaflores</strong>, a passionate Creative Developer & Designer
+          who loves building beautiful, functional digital experiences.
+        </p>
+        <p>
+          I specialize in crafting clean UI/UX designs and bringing them to life with
+          modern web technologies. I enjoy turning ideas into polished, user-friendly products.
+        </p>
+        <div class="about-tags">
+          <span>HTML & CSS</span>
+          <span>JavaScript</span>
+          <span>UI/UX Design</span>
+          <span>Web Development</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section" id="projects">
+    <h2 style="font-size:30px; margin-bottom:24px;">My <span style="color:#8a7cff;">Projects</span></h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio to showcase my skills, projects, and experience as a developer and designer.</p>
+        <span class="project-tag">HTML / CSS / JS</span>
+      </div>
+      <div class="project-card">
+        <h3>UI Design System</h3>
+        <p>A reusable component library built for consistent and scalable interface design across projects.</p>
+        <span class="project-tag">Design</span>
+      </div>
+      <div class="project-card">
+        <h3>Creative Landing Page</h3>
+        <p>A visually engaging landing page with smooth animations and modern layout techniques.</p>
+        <span class="project-tag">Frontend</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="contact-wrapper">
+      <h2>Get In <span>Touch</span></h2>
+      <p>Feel free to reach out — I'm always open to new opportunities and collaborations.</p>
+      <div class="contact-links">
+        <a href="mailto:jom@email.com" class="contact-link">
+          <span class="icon">✉️</span>
+          <span>jom@email.com</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="icon">💼</span>
+          <span>LinkedIn — Jom Villaflores</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="icon">🐙</span>
+          <span>GitHub — @jomvillaflores</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  function showSection(id, clickedEl) {
+    // Hide all sections
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    // Show the target section
+    document.getElementById(id).classList.add('active');
+    // Update active nav link
+    document.querySelectorAll('.navbar nav a').forEach(a => a.classList.remove('active'));
+    if (clickedEl && clickedEl.tagName === 'A') {
+      clickedEl.classList.add('active');
+    }
+  }
+</script>
+
+</body>
+</html>
